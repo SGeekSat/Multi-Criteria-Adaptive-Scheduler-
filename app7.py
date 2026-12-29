@@ -13,10 +13,14 @@ import uuid
 # GROQ API KEY CONFIGURATION
 # ==========================================
 try:
-    DIRECT_GROQ_API_KEY = st.secrets["GROQ_API_KEY"]
+    DIRECT_GROQ_API_KEY = st.secrets.get("GROQ_API_KEY", "")
 except Exception:
-    # Allows local development using an environment variable
-    DIRECT_GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
+    DIRECT_GROQ_API_KEY = ""
+
+DIRECT_GROQ_API_KEY = (
+    DIRECT_GROQ_API_KEY
+    or os.environ.get("GROQ_API_KEY", "")
+).strip()
 
 if DIRECT_GROQ_API_KEY:
     os.environ["GROQ_API_KEY"] = DIRECT_GROQ_API_KEY
