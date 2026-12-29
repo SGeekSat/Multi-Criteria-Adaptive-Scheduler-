@@ -1,6 +1,6 @@
-# QuantSch
+# Multi-Criteria Adaptive Scheduler (MCAS)
 
-QuantSch is a quantitative scheduling and analysis project. This repository is designed to organize quantitative workflows, supporting code, experiments, and reusable utilities in a single place.
+MCAS (Multi-Criteria Adaptive CPU Scheduling) is an intelligent CPU scheduling framework that dynamically optimizes process execution using real-time entropy-based analysis and machine learning integration. It evaluates multiple scheduling parameters to improve resource allocation, adaptability, and scheduling efficiency across different workload scenarios
 
 ## Features
 
@@ -40,7 +40,7 @@ Update this section with concrete commands once the project entry points and con
 ## Project Structure
 
 ```text
-QuantSch/
+Multi-Criteria-Adaptive-Scheduler/
 ├── README.md
 └── <project files and directories>
 ```
