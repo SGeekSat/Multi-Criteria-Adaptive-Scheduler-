@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+plotly
+streamlit
+yfinance
+requests
+python-dotenv
+joblib
+torch
+groq
