@@ -8,12 +8,17 @@ import json
 from groq import Groq
 from core.storage_engine import StorageEngine
 import uuid
-# ==========================================
-# 🔑 API KEY — replace value with st.secrets in production
-# ==========================================
-DIRECT_GROQ_API_KEY = "***REMOVED***"
 
-if DIRECT_GROQ_API_KEY and not DIRECT_GROQ_API_KEY.startswith("your_groq"):
+# ==========================================
+# GROQ API KEY CONFIGURATION
+# ==========================================
+try:
+    DIRECT_GROQ_API_KEY = st.secrets["GROQ_API_KEY"]
+except Exception:
+    # Allows local development using an environment variable
+    DIRECT_GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
+
+if DIRECT_GROQ_API_KEY:
     os.environ["GROQ_API_KEY"] = DIRECT_GROQ_API_KEY
 
 from core.workload_gen import WorkloadGenerator
