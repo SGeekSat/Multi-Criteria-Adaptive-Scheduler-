@@ -56,3 +56,14 @@ Contributions are welcome. To contribute:
 
 ## License
 
+This project is licensed under the [MIT License](LICENSE).
+
+## Attribution
+
+If you use, reference, or build upon this project, please provide appropriate credit by linking back to this repository.
+
+**Author:** Surat Satsangi  
+**Repository:** [QuantSch](https://github.com/SGeekSat/QuantSch)
+
+A citation or acknowledgment is appreciated!
+
